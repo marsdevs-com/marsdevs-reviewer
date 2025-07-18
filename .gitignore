@@ -27,7 +27,6 @@ coverage.xml
 .hypothesis/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -40,3 +39,5 @@ coverage.xml
 
 # Project specific
 *.backup
+config.bat
+node_modules
