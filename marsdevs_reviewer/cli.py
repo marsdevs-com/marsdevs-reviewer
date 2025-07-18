@@ -3,6 +3,9 @@
 Command-line interface for MarsDevs Code Reviewer.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 import argparse
 import subprocess
